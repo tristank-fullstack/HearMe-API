@@ -1,0 +1,43 @@
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Gradle (si hubiera)
+.gradle/
+build/
+
+# Logs y temporales
+*.log
+*.tmp
+*.swp
+
+# Entornos / secretos
+.env
+.env.*.local
+
+# JDT / VSCode / otros IDEs
+.vscode/
+
+# Java
+hs_err_pid*
+# JARs y builds
+*.jar
+/out/
+/target/
+
+# Claves y secretos
+*.json
+firebase-service-account-key.json
+
+
+
+
